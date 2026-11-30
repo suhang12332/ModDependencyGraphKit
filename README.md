@@ -17,8 +17,3 @@ A Swift Package for building, laying out, and rendering mod dependency graphs. D
 - `ModDependencyGraphCanvasView`: renders the graph canvas
 - `ModDependencyGraphWindowView`: complete window content
 - `ModDependencyGraphViewModel`: loading and state management
-
-## Requirements
-
-- macOS 14+
-- Swift 6
